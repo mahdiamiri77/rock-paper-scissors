@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <defs>
+    <linearGradient id="rTop" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#c7e9ff"/><stop offset="1" stop-color="#7dbdff"/>
+    </linearGradient>
+    <linearGradient id="rMid" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#54a0ff"/><stop offset="1" stop-color="#2e6fd0"/>
+    </linearGradient>
+    <linearGradient id="rDark" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2b5cb8"/><stop offset="1" stop-color="#12305f"/>
+    </linearGradient>
+  </defs>
+
+  <!-- پس‌زمینه سفید با حلقه آبی روشن -->
+  <circle cx="100" cy="100" r="92" fill="#ffffff" stroke="#dce9ff" stroke-width="3"/>
+
+  <!-- سایه زمین -->
+  <ellipse cx="102" cy="158" rx="52" ry="8" fill="#1f4c99" opacity=".12"/>
+
+  <!-- بدنه سنگ -->
+  <path d="M46 126 L56 78 L90 50 L138 56 L160 96 L150 138 L100 156 Z"
+        fill="url(#rMid)" stroke="#12305f" stroke-width="3.5" stroke-linejoin="round"/>
+
+  <!-- وجه روشن بالا -->
+  <path d="M56 78 L90 50 L138 56 L112 88 L70 94 Z"
+        fill="url(#rTop)" stroke="#12305f" stroke-width="3" stroke-linejoin="round"/>
+
+  <!-- وجه تیره راست -->
+  <path d="M138 56 L160 96 L150 138 L118 110 L112 88 Z"
+        fill="url(#rDark)" stroke="#12305f" stroke-width="3" stroke-linejoin="round"/>
+
+  <!-- برق لبه -->
+  <path d="M60 78 L90 55 L132 60" fill="none" stroke="#ffffff" stroke-width="2.5"
+        stroke-linecap="round" opacity=".8"/>
+
+  <!-- ترک و نقاط -->
+  <path d="M78 118 L92 126 L104 122" fill="none" stroke="#12305f"
+        stroke-width="2.5" stroke-linecap="round" opacity=".45"/>
+  <circle cx="84" cy="136" r="3.5" fill="#12305f" opacity=".4"/>
+  <circle cx="126" cy="142" r="2.5" fill="#12305f" opacity=".4"/>
+
+  <!-- درخشش -->
+  <g fill="#2e86de">
+    <path d="M152 40 l3 7 7 3 -7 3 -3 7 -3 -7 -7 -3 7 -3 Z" opacity=".85"/>
+    <circle cx="48" cy="60" r="2.5" opacity=".7"/>
+  </g>
+</svg>

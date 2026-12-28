@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <defs>
+    <linearGradient id="pBody" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eef5ff"/>
+    </linearGradient>
+    <linearGradient id="pFold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#c7e9ff"/><stop offset="1" stop-color="#7aa9e8"/>
+    </linearGradient>
+  </defs>
+
+  <!-- پس‌زمینه سفید با حلقه آبی روشن -->
+  <circle cx="100" cy="100" r="92" fill="#ffffff" stroke="#dce9ff" stroke-width="3"/>
+
+  <!-- سایه -->
+  <rect x="58" y="48" width="88" height="110" rx="8" fill="#1f4c99" opacity=".12"/>
+
+  <!-- بدنه کاغذ -->
+  <path d="M62 42 L118 42 L146 70 L146 152 Q146 160 138 160 L62 160 Q54 160 54 152 L54 50 Q54 42 62 42 Z"
+        fill="url(#pBody)" stroke="#1f4c99" stroke-width="3.5" stroke-linejoin="round"/>
+
+  <!-- گوشه تاخورده -->
+  <path d="M118 42 L118 70 L146 70 Z" fill="url(#pFold)"
+        stroke="#1f4c99" stroke-width="3.5" stroke-linejoin="round"/>
+
+  <!-- خطوط متن آبی -->
+  <line x1="68" y1="92"  x2="132" y2="92"  stroke="#2e86de" stroke-width="5.5" stroke-linecap="round"/>
+  <line x1="68" y1="110" x2="124" y2="110" stroke="#0abde3" stroke-width="5.5" stroke-linecap="round"/>
+  <line x1="68" y1="128" x2="110" y2="128" stroke="#7dbdff" stroke-width="5.5" stroke-linecap="round"/>
+  <line x1="68" y1="146" x2="96"  y2="146" stroke="#c7e9ff" stroke-width="5.5" stroke-linecap="round"/>
+
+  <!-- درخشش -->
+  <g fill="#2e86de">
+    <path d="M156 38 l3 7 7 3 -7 3 -3 7 -3 -7 -7 -3 7 -3 Z" opacity=".85"/>
+    <circle cx="46" cy="62" r="2.5" opacity=".7"/>
+  </g>
+</svg>
